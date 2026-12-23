@@ -1,0 +1,35 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>netstandard2.1</TargetFramework>
+        <AssemblyName>SilkHUD</AssemblyName>
+        <RootNamespace>SilkHUD</RootNamespace>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Reference Include="BepInEx">
+            <HintPath>.\lib\BepInEx.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+
+        <Reference Include="UnityEngine.CoreModule">
+            <HintPath>.\lib\UnityEngine.CoreModule.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+
+        <Reference Include="Assembly-CSharp">
+            <HintPath>.\lib\Assembly-CSharp.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+        <Reference Include='UnityEngine.InputLegacyModule'>
+            <HintPath>.\lib\UnityEngine.InputLegacyModule.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+
+            <Reference Include="UnityEngine">
+    <HintPath>.\lib\UnityEngine.dll</HintPath>
+    <Private>false</Private>
+</Reference>
+    </ItemGroup>
+
+</Project>
